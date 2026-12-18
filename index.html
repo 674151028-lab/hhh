@@ -1,0 +1,1661 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Happy Anniversary My Love 💗 | Luxury Love Story</title>
+
+  <!-- Google Fonts: Dancing Script + Mali + Prompt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Mali:wght@400;500;600;700&family=Prompt:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================
+       1. LUXURY ROSE-GOLD & PEARL THEME (Optimized for 60fps)
+       ========================================= */
+    :root {
+      --bg-cream: #fffcfb;
+      --bg-soft-pink: #ffeef4;
+      --bg-pastel-pink: #ffd6e5;
+      --accent-rose: #ff7aa2;
+      --accent-deep: #d6336c;
+      --accent-plum: #9c2550;
+      --accent-gold: #e5b887;
+      --accent-gold-light: #f9e3c6;
+      --text-main: #4a2836;
+      --text-soft: #85596b;
+      --glass-bg: rgba(255, 255, 255, 0.86);
+      --glass-strong: rgba(255, 255, 255, 0.94);
+      --glass-border: rgba(255, 255, 255, 0.98);
+      --shadow-soft: 0 18px 40px rgba(214, 51, 108, 0.12);
+      --shadow-glow: 0 12px 28px rgba(255, 92, 141, 0.4);
+      --shadow-card: 0 12px 26px rgba(74, 40, 54, 0.1);
+      --radius-xl: 34px;
+      --radius-lg: 26px;
+      --radius-md: 18px;
+      --font-script: 'Dancing Script', cursive;
+      --font-display: 'Mali', 'Prompt', sans-serif;
+      --font-body: 'Prompt', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-main);
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      position: relative;
+      line-height: 1.65;
+      background: #fff4f8;
+    }
+
+    /* Scroll Progress Bar */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 0%;
+      z-index: 500;
+      background: linear-gradient(90deg, #ff9ebb, #d6336c, #f3c68f, #ff7aa2);
+      border-radius: 0 999px 999px 0;
+      will-change: width;
+    }
+
+    /* =========================================
+       2. DREAMY BACKGROUND (GPU-friendly)
+       ========================================= */
+    .fixed-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 12% 14%, rgba(255, 204, 224, 0.85) 0%, transparent 48%),
+        radial-gradient(circle at 88% 12%, rgba(255, 232, 202, 0.82) 0%, transparent 46%),
+        radial-gradient(circle at 78% 86%, rgba(255, 188, 218, 0.78) 0%, transparent 50%),
+        linear-gradient(160deg, #fffdfb 0%, #fff0f5 46%, #ffdfeb 100%);
+      transform: translateZ(0);
+    }
+
+    .bg-orb {
+      position: fixed;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: -1;
+      opacity: 0.45;
+      will-change: transform;
+      animation: orbDrift 24s ease-in-out infinite alternate;
+    }
+    .bg-orb-1 {
+      width: 420px; height: 420px;
+      background: radial-gradient(circle, #ffb0ce 0%, transparent 70%);
+      top: -120px; left: -100px;
+    }
+    .bg-orb-2 {
+      width: 360px; height: 360px;
+      background: radial-gradient(circle, #ffdab4 0%, transparent 70%);
+      bottom: 4%; right: -90px;
+      animation-delay: -8s;
+    }
+
+    @keyframes orbDrift {
+      from { transform: translate3d(0, 0, 0) scale(1); }
+      to { transform: translate3d(40px, 30px, 0) scale(1.1); }
+    }
+
+    .ambient-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+      contain: strict;
+    }
+
+    .floating-item {
+      position: absolute;
+      bottom: -50px;
+      user-select: none;
+      will-change: transform, opacity;
+      animation: floatUp linear infinite;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(0.85); opacity: 0; }
+      15% { opacity: 0.8; }
+      85% { opacity: 0.55; }
+      100% { transform: translate3d(var(--sway, 16px), -112vh, 0) rotate(24deg) scale(0.95); opacity: 0; }
+    }
+
+    .twinkle-star {
+      position: absolute;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 0 8px #ff9ebb;
+      will-change: transform, opacity;
+      animation: twinkle var(--dur, 3s) ease-in-out infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; transform: scale(0.6); }
+      50% { opacity: 0.95; transform: scale(1.5); }
+    }
+
+    /* Click heart burst */
+    .click-heart {
+      position: fixed;
+      pointer-events: none;
+      z-index: 9999;
+      font-size: 1.5rem;
+      transform: translate(-50%, -50%);
+      will-change: transform, opacity;
+      animation: popHeart 0.85s ease-out forwards;
+    }
+
+    @keyframes popHeart {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.5); }
+      100% { opacity: 0; transform: translate(-50%, calc(-50% - 85px)) scale(1.1); }
+    }
+
+    /* Fullscreen Heart Explosion & Rain */
+    .mega-burst-heart {
+      position: fixed;
+      pointer-events: none;
+      z-index: 1200;
+      font-size: var(--sz, 2rem);
+      left: var(--ox, 50%);
+      top: var(--oy, 50%);
+      transform: translate(-50%, -50%);
+      will-change: transform, opacity;
+      filter: drop-shadow(0 6px 12px rgba(214, 51, 108, 0.25));
+      animation: megaBurst var(--dur, 1.4s) cubic-bezier(0.12, 0.88, 0.28, 1) forwards;
+    }
+
+    @keyframes megaBurst {
+      0% { opacity: 1; transform: translate(-50%, -50%) scale(0.25) rotate(0deg); }
+      72% { opacity: 1; }
+      100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(var(--sc, 1.4)) rotate(var(--rot));
+      }
+    }
+
+    .rain-petal {
+      position: fixed;
+      top: -48px;
+      pointer-events: none;
+      z-index: 1100;
+      font-size: var(--sz, 1.5rem);
+      will-change: transform, opacity;
+      animation: petalFall linear forwards;
+    }
+
+    @keyframes petalFall {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 1; }
+      100% { transform: translate3d(var(--drift, 50px), 114vh, 0) rotate(380deg); opacity: 0.15; }
+    }
+
+    /* Flash Glow */
+    #unlock-flash {
+      position: fixed;
+      inset: 0;
+      z-index: 1150;
+      pointer-events: none;
+      opacity: 0;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.96) 0%, rgba(255, 190, 215, 0.65) 48%, rgba(255, 122, 162, 0) 100%);
+    }
+    #unlock-flash.flash { animation: unlockFlash 0.85s ease-out forwards; }
+    @keyframes unlockFlash {
+      0% { opacity: 0; transform: scale(0.8); }
+      28% { opacity: 1; transform: scale(1.05); }
+      100% { opacity: 0; transform: scale(1.3); }
+    }
+
+    /* =========================================
+       3. WELCOME SCREEN
+       ========================================= */
+    #welcome-screen {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: max(20px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+      background: radial-gradient(circle at top, #fffdfb 0%, #ffe6f0 52%, #ffc9dd 100%);
+      transition: opacity 0.65s ease, transform 0.65s ease, visibility 0.65s;
+    }
+
+    #welcome-screen.hidden-screen {
+      opacity: 0;
+      transform: scale(1.05);
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .welcome-card {
+      position: relative;
+      max-width: 560px;
+      width: 100%;
+      text-align: center;
+      padding: clamp(42px, 6vw, 58px) clamp(22px, 5vw, 38px);
+      border-radius: var(--radius-xl);
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.96), rgba(255, 243, 248, 0.92));
+      border: 2px solid #fff;
+      box-shadow: 0 26px 60px rgba(214, 51, 108, 0.2);
+      overflow: hidden;
+    }
+
+    .welcome-card::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border-radius: 26px;
+      border: 1.5px dashed rgba(229, 184, 135, 0.8);
+      pointer-events: none;
+    }
+
+    .corner-sparkle {
+      position: absolute;
+      font-size: 1.2rem;
+      pointer-events: none;
+      animation: twinkle 2.8s ease-in-out infinite;
+    }
+    .corner-sparkle.tl { top: 24px; left: 26px; }
+    .corner-sparkle.tr { top: 24px; right: 26px; animation-delay: -0.9s; }
+    .corner-sparkle.bl { bottom: 24px; left: 26px; animation-delay: -1.8s; }
+    .corner-sparkle.br { bottom: 24px; right: 26px; animation-delay: -0.4s; }
+
+    .ribbon-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ffe3ed, #fff6ef, #ffe3ed);
+      color: var(--accent-deep);
+      font-size: 0.85rem;
+      font-weight: 600;
+      border: 1px solid #f5c9d8;
+      margin-bottom: 16px;
+    }
+
+    .hero-heart-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 180px;
+      height: 180px;
+      margin: 6px auto 16px;
+    }
+
+    .hero-ring {
+      position: absolute;
+      inset: 8px;
+      border-radius: 50%;
+      border: 2px dashed rgba(229, 184, 135, 0.8);
+      will-change: transform;
+      animation: spinSlow 22s linear infinite;
+    }
+    .hero-ring-2 {
+      position: absolute;
+      inset: 22px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(255, 138, 176, 0.45);
+      border-top-color: #d6336c;
+      will-change: transform;
+      animation: spinSlow 10s linear infinite reverse;
+    }
+    @keyframes spinSlow { to { transform: rotate(360deg); } }
+
+    .hero-heart-btn {
+      position: relative;
+      z-index: 2;
+      font-size: clamp(4.6rem, 14vw, 6.8rem);
+      line-height: 1;
+      cursor: pointer;
+      will-change: transform;
+      animation: heartbeat 1.7s ease-in-out infinite;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(1.15); }
+      30% { transform: scale(0.98); }
+      45% { transform: scale(1.1); }
+    }
+
+    .welcome-title {
+      font-family: var(--font-script);
+      font-size: clamp(2.4rem, 6.4vw, 3.5rem);
+      font-weight: 700;
+      color: var(--accent-deep);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+
+    .welcome-subtitle {
+      font-family: var(--font-display);
+      font-size: clamp(1rem, 3vw, 1.15rem);
+      color: var(--text-soft);
+      margin-bottom: 28px;
+    }
+
+    .btn-primary-love {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 38px;
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #fff;
+      background: linear-gradient(135deg, #ff8cb2 0%, #ea437a 55%, #cc2b63 100%);
+      border: 1.5px solid rgba(255,255,255,0.45);
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: var(--shadow-glow);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary-love:hover { transform: translateY(-2px) scale(1.03); }
+    .btn-primary-love:active { transform: scale(0.98); }
+
+    /* PASSCODE MODAL */
+    .passcode-box { text-align: center; max-width: 430px !important; }
+    .passcode-icon { font-size: 3rem; margin-bottom: 6px; display: inline-block; }
+    .passcode-date-input {
+      width: 100%; padding: 13px 16px; font-size: 1.06rem; font-family: var(--font-display);
+      color: var(--accent-deep); text-align: center; border-radius: 16px;
+      border: 2px solid #ffc2d6; background: #fff8fa; margin: 14px 0 8px; outline: none;
+    }
+    .passcode-date-input:focus { border-color: var(--accent-deep); }
+    .passcode-error { min-height: 24px; font-size: 0.92rem; color: #d63368; font-weight: 500; margin-bottom: 12px; }
+    .shake { animation: shakeX 0.38s ease; }
+    @keyframes shakeX {
+      0%, 100% { transform: translateX(0); }
+      25% { transform: translateX(-8px); }
+      75% { transform: translateX(8px); }
+    }
+
+    /* =========================================
+       4. MAIN APP & NAVBAR
+       ========================================= */
+    #main-app {
+      position: relative;
+      z-index: 1;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 18px max(16px, env(safe-area-inset-right)) 96px max(16px, env(safe-area-inset-left));
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    #main-app.visible { opacity: 1; transform: translateY(0); }
+
+    .top-nav {
+      position: sticky;
+      top: max(12px, env(safe-area-inset-top));
+      z-index: 40;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 20px;
+      border-radius: 30px;
+      background: var(--glass-strong);
+      border: 1.5px solid var(--glass-border);
+      box-shadow: 0 12px 28px rgba(214, 51, 108, 0.12);
+      margin-bottom: 44px;
+    }
+
+    @media (max-width: 900px) {
+      .top-nav { justify-content: center; }
+      .nav-links {
+        order: 3; width: 100%; justify-content: center;
+        border-top: 1px solid rgba(255, 194, 214, 0.45); padding-top: 6px;
+      }
+    }
+
+    .brand-pill {
+      font-family: var(--font-display);
+      font-weight: 700;
+      color: var(--accent-deep);
+      font-size: 1.02rem;
+      display: flex; align-items: center; gap: 6px;
+    }
+
+    .nav-links { display: flex; flex-wrap: wrap; gap: 4px; }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--text-main);
+      padding: 6px 13px;
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .nav-links a:hover { background: var(--bg-pastel-pink); color: var(--accent-deep); }
+
+    .top-actions { display: flex; align-items: center; gap: 8px; }
+
+    .btn-chip {
+      border: 1.5px solid #ffc4d8;
+      background: #fff8fa;
+      color: var(--accent-deep);
+      font-family: var(--font-body);
+      font-size: 0.84rem;
+      font-weight: 500;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-chip:hover { background: #ffe3ed; }
+    .btn-chip.active {
+      background: linear-gradient(135deg, #ff85a9, #d6336c);
+      color: #fff; border-color: transparent;
+    }
+
+    .music-disc { display: inline-block; }
+    .btn-chip.active .music-disc { animation: spinSlow 3s linear infinite; }
+
+    section { margin-bottom: 72px; scroll-margin-top: 108px; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.in-view { opacity: 1; transform: translateY(0); }
+
+    .section-header { text-align: center; margin-bottom: 28px; }
+    .section-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-deep);
+      background: #fff5f9;
+      padding: 5px 18px;
+      border-radius: 999px;
+      border: 1px solid #f5ccd9;
+      margin-bottom: 10px;
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 4.2vw, 2.25rem);
+      font-weight: 700;
+    }
+
+    .glass-panel {
+      background: var(--glass-bg);
+      border: 2px solid var(--glass-border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-soft);
+      padding: clamp(24px, 4.5vw, 44px);
+    }
+
+    /* =========================================
+       5. LOVE COUNTDOWN + MILESTONE BAR
+       ========================================= */
+    .countdown-banner { text-align: center; margin-bottom: 24px; }
+    .couple-names-display {
+      font-family: var(--font-display);
+      font-size: clamp(1.45rem, 4vw, 1.9rem);
+      color: var(--accent-deep);
+      font-weight: 700;
+    }
+    .start-date-label { font-size: 0.95rem; color: var(--text-soft); margin-top: 4px; }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 14px;
+      margin: 24px 0;
+    }
+    @media (max-width: 960px) { .countdown-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 480px) { .countdown-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+
+    .time-box {
+      position: relative;
+      background: linear-gradient(155deg, #ffffff, #ffe6f0);
+      border: 2px solid #fff;
+      border-radius: 24px;
+      padding: 22px 10px 16px;
+      text-align: center;
+      box-shadow: 0 10px 22px rgba(214, 51, 108, 0.12);
+    }
+    .time-box::before {
+      content: "💗";
+      position: absolute;
+      top: -11px; right: 10px;
+      font-size: 1rem;
+    }
+
+    .time-value {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.4vw, 2.9rem);
+      font-weight: 700;
+      color: var(--accent-deep);
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+      display: inline-block;
+    }
+    .time-unit { margin-top: 6px; font-size: 0.9rem; font-weight: 500; }
+
+    .milestone-box {
+      max-width: 680px;
+      margin: 22px auto 10px;
+      padding: 15px 18px;
+      border-radius: 20px;
+      background: #fff;
+      border: 1.5px solid #ffd6e6;
+    }
+    .milestone-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      color: var(--accent-plum);
+      margin-bottom: 8px;
+    }
+    .milestone-track {
+      width: 100%;
+      height: 11px;
+      border-radius: 999px;
+      background: #ffe3ee;
+      overflow: hidden;
+    }
+    .milestone-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ff9ebb, #d6336c, #e5b887);
+      transition: width 0.6s ease;
+    }
+
+    .countdown-footer-msg { text-align: center; margin-top: 20px; }
+    .countdown-footer-msg .en-line {
+      font-family: var(--font-script);
+      font-size: clamp(1.7rem, 4.2vw, 2.3rem);
+      font-weight: 700;
+      color: var(--accent-deep);
+    }
+    .countdown-footer-msg .th-line { color: var(--text-soft); margin-top: 4px; font-size: 0.98rem; }
+
+    /* =========================================
+       6. OUR MEMORIES (POLAROID SCRAPBOOK - CLEAN!)
+       ========================================= */
+    .polaroid-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 30px; }
+
+    .polaroid-card {
+      position: relative;
+      background: #ffffff;
+      padding: 14px 14px 24px;
+      border-radius: 14px;
+      box-shadow: var(--shadow-card);
+      border: 1px solid #ffe6f0;
+      cursor: pointer;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .polaroid-card::before {
+      content: "";
+      position: absolute;
+      top: -11px; left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 74px; height: 22px;
+      background: rgba(255, 200, 222, 0.85);
+      border-radius: 3px;
+      z-index: 2;
+    }
+    .polaroid-card:nth-child(odd) { transform: rotate(-1.5deg); }
+    .polaroid-card:nth-child(even) { transform: rotate(1.5deg); }
+    .polaroid-card:hover { transform: translateY(-8px) rotate(0deg) scale(1.03); z-index: 5; }
+
+    .polaroid-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3.4;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff0f6;
+      border: 2px solid #ffd4e4;
+    }
+    .polaroid-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .sticker-corner {
+      position: absolute; top: 7px; left: 7px;
+      background: rgba(255, 255, 255, 0.94);
+      padding: 2px 8px; border-radius: 999px; font-size: 0.9rem;
+    }
+    .heart-badge-corner { position: absolute; bottom: 7px; right: 8px; font-size: 1.1rem; }
+    .polaroid-caption {
+      margin-top: 12px; font-family: var(--font-display);
+      font-size: 0.96rem; color: var(--text-main); text-align: center; word-break: break-word;
+    }
+    .polaroid-date { font-size: 0.78rem; color: var(--accent-rose); text-align: center; margin-top: 2px; font-weight: 500; }
+
+    .delete-photo-btn {
+      position: absolute; top: -8px; right: -8px;
+      width: 28px; height: 28px; border-radius: 50%;
+      border: 2px solid #fff; background: #ff6b98; color: #fff;
+      font-size: 0.82rem; cursor: pointer; z-index: 4;
+    }
+
+    /* =========================================
+       7. LOVE LETTER
+       ========================================= */
+    .letter-stage { display: flex; flex-direction: column; align-items: center; padding: 14px 0; }
+    .envelope-wrapper {
+      position: relative; width: min(360px, 90vw); height: 226px;
+      cursor: pointer; perspective: 900px; margin-bottom: 20px;
+    }
+    .envelope-body {
+      position: relative; width: 100%; height: 100%;
+      background: linear-gradient(145deg, #ffa4c0, #ff6c98);
+      border-radius: 22px; box-shadow: 0 20px 42px rgba(214, 51, 108, 0.28);
+    }
+    .envelope-pocket {
+      position: absolute; inset: 0; border-radius: 22px;
+      background: linear-gradient(180deg, #ff8eb2 0%, #ff5f90 100%);
+      clip-path: polygon(0 38%, 50% 68%, 100% 38%, 100% 100%, 0 100%); z-index: 3;
+    }
+    .envelope-flap {
+      position: absolute; top: 0; left: 0; width: 100%; height: 58%;
+      background: linear-gradient(180deg, #ffc4d8 0%, #ff93b5 100%);
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center;
+      transition: transform 0.55s ease, z-index 0.25s; z-index: 4;
+    }
+    .envelope-wrapper.open .envelope-flap { transform: rotateX(180deg); z-index: 1; }
+    .wax-seal {
+      position: absolute; top: 46%; left: 50%; transform: translate(-50%, -50%);
+      z-index: 5; width: 60px; height: 60px; border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #ff99b8, #c7285b);
+      border: 3px solid #fff3f7; color: #fff; font-size: 1.5rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: opacity 0.3s ease;
+    }
+    .envelope-wrapper.open .wax-seal { opacity: 0; pointer-events: none; }
+
+    .letter-paper {
+      width: min(650px, 100%); max-height: 0; opacity: 0; overflow: hidden;
+      background:
+        repeating-linear-gradient(transparent, transparent 33px, rgba(235, 196, 210, 0.4) 33px, rgba(235, 196, 210, 0.4) 34px),
+        #fffefe;
+      border: 2px dashed #e5b887; border-radius: var(--radius-md);
+      transition: max-height 0.65s ease, opacity 0.5s ease, padding 0.4s ease;
+      padding: 0 26px;
+    }
+    .letter-paper.revealed { max-height: 980px; opacity: 1; padding: 32px clamp(20px, 4vw, 40px); margin-top: 14px; }
+    .letter-text { white-space: pre-line; font-family: var(--font-display); font-size: clamp(1rem, 2.5vw, 1.1rem); line-height: 34px; }
+
+    /* =========================================
+       8. WISHES & INTERACTIVE & FOREVER
+       ========================================= */
+    .wishes-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .wish-card {
+      background: #fff;
+      border: 1.5px solid #ffe4ee; border-radius: 24px; padding: 26px 18px; text-align: center;
+      box-shadow: 0 10px 24px rgba(214, 51, 108, 0.09);
+      transition: transform 0.22s ease;
+    }
+    .wish-card:hover { transform: translateY(-6px); }
+    .wish-icon { font-size: 2.3rem; margin-bottom: 10px; display: inline-block; }
+    .wish-text { font-family: var(--font-display); font-size: 1rem; font-weight: 500; }
+
+    .interactive-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 20px; }
+    .btn-love-action {
+      padding: 12px 20px; border-radius: 999px;
+      border: 1.5px solid #ffc2d6; background: #fff;
+      color: var(--accent-deep); font-family: var(--font-display); font-size: 0.94rem; font-weight: 600;
+      cursor: pointer; box-shadow: 0 6px 16px rgba(214, 51, 108, 0.1);
+      transition: all 0.2s ease;
+    }
+    .btn-love-action:hover {
+      background: linear-gradient(135deg, #ff85a9, #d6336c);
+      color: #fff; border-color: transparent;
+    }
+    .btn-export-highlight {
+      background: linear-gradient(135deg, #e5b887, #d6336c);
+      color: #fff;
+      border-color: transparent;
+    }
+
+    .love-response-box {
+      min-height: 92px; display: flex; align-items: center; justify-content: center; text-align: center;
+      padding: 18px 24px; border-radius: var(--radius-md);
+      background: #fff6fa; border: 1.5px dashed #ff9ebb;
+      font-family: var(--font-display); font-size: 1.08rem; color: var(--accent-deep);
+    }
+
+    .forever-section {
+      position: relative;
+      text-align: center; padding: clamp(50px, 6vw, 72px) 24px;
+      border-radius: var(--radius-xl);
+      background: linear-gradient(155deg, #ffffff, #ffd6e7);
+      border: 2px solid #fff;
+      box-shadow: 0 22px 52px rgba(214, 51, 108, 0.18);
+    }
+    .forever-heart { font-size: clamp(4rem, 11vw, 5.8rem); display: inline-block; margin-bottom: 12px; }
+    .forever-message {
+      white-space: pre-line; font-family: var(--font-display);
+      font-size: clamp(1.04rem, 3vw, 1.3rem); font-weight: 600;
+      max-width: 650px; margin: 0 auto; line-height: 1.9;
+    }
+    .forever-signoff {
+      margin-top: 22px; font-family: var(--font-script);
+      font-size: clamp(2.3rem, 6vw, 3.4rem); font-weight: 700; color: var(--accent-deep);
+    }
+
+    #scroll-top-btn {
+      position: fixed;
+      right: max(18px, env(safe-area-inset-right));
+      bottom: max(18px, env(safe-area-inset-bottom));
+      width: 48px; height: 48px; border-radius: 50%;
+      border: 2px solid #fff;
+      background: linear-gradient(135deg, #ff8ab0, #d6336c);
+      color: #fff; font-size: 1.25rem; cursor: pointer; z-index: 60;
+      box-shadow: 0 10px 22px rgba(214, 51, 108, 0.35);
+      opacity: 0; pointer-events: none; transition: opacity 0.25s ease;
+    }
+    #scroll-top-btn.show { opacity: 1; pointer-events: auto; }
+
+    /* =========================================
+       9. MODALS & SETTINGS PHOTO SECTION
+       ========================================= */
+    .modal-backdrop {
+      position: fixed; inset: 0;
+      background: rgba(52, 24, 36, 0.62);
+      z-index: 300; display: none; align-items: center; justify-content: center; padding: 18px;
+    }
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      position: relative; max-width: 580px; width: 100%; max-height: 88dvh;
+      overflow-y: auto; -webkit-overflow-scrolling: touch;
+      background: #fffdfd; border-radius: 26px; padding: 24px;
+      box-shadow: 0 24px 55px rgba(0, 0, 0, 0.24); border: 2px solid #ffd6e6;
+    }
+    .modal-close {
+      position: absolute; top: 14px; right: 14px; width: 34px; height: 34px;
+      border-radius: 50%; border: none; background: #ffe3ed; color: var(--accent-deep);
+      font-size: 1.1rem; cursor: pointer;
+    }
+    .lightbox-img { width: 100%; max-height: 60dvh; object-fit: contain; border-radius: 14px; background: #fff5f9; margin-bottom: 12px; }
+    .form-group { margin-bottom: 12px; }
+    .form-group label { display: block; font-size: 0.9rem; font-weight: 500; margin-bottom: 5px; }
+    .form-group input, .form-group textarea {
+      width: 100%; padding: 10px 13px; border-radius: 12px;
+      border: 1.5px solid #ffc9dc; font-family: var(--font-body); font-size: 0.95rem;
+      color: var(--text-main); background: #fff9fb; outline: none;
+    }
+    .form-group textarea { min-height: 105px; resize: vertical; }
+
+    .settings-photo-box {
+      margin: 18px 0;
+      padding: 16px;
+      border-radius: 18px;
+      background: #fff5f9;
+      border: 1.5px dashed #ff9ebb;
+    }
+    .settings-photo-box h4 {
+      font-family: var(--font-display);
+      color: var(--accent-deep);
+      font-size: 0.98rem;
+      margin-bottom: 10px;
+    }
+    .settings-photo-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .settings-photo-note {
+      font-size: 0.8rem;
+      color: var(--text-soft);
+      line-height: 1.5;
+    }
+
+    .modal-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <div id="unlock-flash" aria-hidden="true"></div>
+  <div class="fixed-bg" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="ambient-layer" id="ambient-layer" aria-hidden="true"></div>
+
+  <!-- หน้าแรก WELCOME -->
+  <div id="welcome-screen" role="dialog" aria-label="หน้าต้อนรับวันครบรอบ">
+    <div class="welcome-card">
+      <span class="corner-sparkle tl">✨</span>
+      <span class="corner-sparkle tr">✨</span>
+      <span class="corner-sparkle bl">🌸</span>
+      <span class="corner-sparkle br">🌸</span>
+      <div class="ribbon-badge">🎀 Special Gift For You ✦</div>
+      <div class="hero-heart-wrap">
+        <div class="hero-ring" aria-hidden="true"></div>
+        <div class="hero-ring-2" aria-hidden="true"></div>
+        <div class="hero-heart-btn" id="welcome-heart" title="กดเพื่อเปิดหัวใจ" role="button" tabindex="0">💗</div>
+      </div>
+      <h1 class="welcome-title">Happy Anniversary My Love</h1>
+      <p class="welcome-subtitle">ทุกวินาทีที่มีเธอ คือช่วงเวลาที่ดีที่สุดของเรา 💗</p>
+      <button type="button" class="btn-primary-love" id="open-heart-btn">Open My Heart 💌</button>
+    </div>
+  </div>
+
+  <!-- ด่านตอบวันครบรอบก่อนเข้าเว็บ -->
+  <div class="modal-backdrop" id="passcode-modal" role="dialog" aria-modal="true" aria-label="ยืนยันวันครบรอบ">
+    <div class="modal-box passcode-box" id="passcode-box">
+      <button type="button" class="modal-close" id="close-passcode" aria-label="ปิด">✕</button>
+      <div class="passcode-icon">🔐</div>
+      <h3 style="font-family: var(--font-display); color: var(--accent-deep); font-size: 1.3rem;">
+        ตอบวันครบรอบก่อนเข้าสู่หัวใจเค้าหน่อยนะ 💗
+      </h3>
+      <p style="color: var(--text-soft); font-size: 0.94rem; margin-top: 6px;">
+        เลือกวัน/เดือน/ปี ค.ศ. ที่เราเริ่มคบกัน
+      </p>
+      <input type="date" id="passcode-date-input" class="passcode-date-input" />
+      <div class="passcode-error" id="passcode-error"></div>
+      <button type="button" class="btn-primary-love" id="verify-passcode-btn" style="width: 100%;">
+        ปลดล็อกหัวใจ 💖
+      </button>
+    </div>
+  </div>
+
+  <!-- หน้าหลัก -->
+  <main id="main-app">
+    <header class="top-nav">
+      <div class="brand-pill">💗 <span id="nav-couple-title">Our Love Story</span></div>
+      <nav class="nav-links" aria-label="เมนูหลัก">
+        <a href="#countdown-section">Countdown</a>
+        <a href="#memories-section">Memories</a>
+        <a href="#letter-section">Love Letter</a>
+        <a href="#wishes-section">Wishes</a>
+        <a href="#forever-section">Forever</a>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="btn-chip" id="music-toggle-btn" aria-pressed="false">
+          <span class="music-disc" aria-hidden="true">💿</span>
+          <span id="music-label">เปิดเพลงรัก</span>
+        </button>
+        <button type="button" class="btn-chip" id="open-settings-btn">✏️ ตั้งค่า</button>
+      </div>
+    </header>
+
+    <!-- LOVE COUNTDOWN -->
+    <section id="countdown-section" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">✦ Real-Time Love Timer ✦</span>
+        <h2 class="section-title">Love Countdown 💞</h2>
+      </div>
+      <div class="glass-panel">
+        <div class="countdown-banner">
+          <div class="couple-names-display" id="display-couple-names">เค้า &amp; เธอ</div>
+          <div class="start-date-label" id="display-start-date">เริ่มต้นรักกันตั้งแต่วันที่ ...</div>
+        </div>
+        <div class="countdown-grid">
+          <div class="time-box"><div class="time-value" id="cd-years">0</div><div class="time-unit">ปี</div></div>
+          <div class="time-box"><div class="time-value" id="cd-months">0</div><div class="time-unit">เดือน</div></div>
+          <div class="time-box"><div class="time-value" id="cd-days">0</div><div class="time-unit">วัน</div></div>
+          <div class="time-box"><div class="time-value" id="cd-hours">00</div><div class="time-unit">ชั่วโมง</div></div>
+          <div class="time-box"><div class="time-value" id="cd-minutes">00</div><div class="time-unit">นาที</div></div>
+          <div class="time-box"><div class="time-value" id="cd-seconds">00</div><div class="time-unit">วินาที</div></div>
+        </div>
+
+        <div class="milestone-box">
+          <div class="milestone-meta">
+            <span id="milestone-title">🎀 นับถอยหลังสู่วันครบรอบปีถัดไป</span>
+            <span id="milestone-percent">0%</span>
+          </div>
+          <div class="milestone-track">
+            <div class="milestone-fill" id="milestone-fill"></div>
+          </div>
+        </div>
+
+        <div class="countdown-footer-msg">
+          <p class="en-line">Every second with you is precious.</p>
+          <p class="th-line">ขอบคุณที่เข้ามาเป็นความสุขในชีวิตของกันและกัน</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR MEMORIES (สะอาดตา สวยงาม ไม่มีปุ่มรก) -->
+    <section id="memories-section" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">✦ Polaroid Album ✦</span>
+        <h2 class="section-title">Our Memories 📸</h2>
+      </div>
+      <div class="polaroid-grid" id="polaroid-grid"></div>
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section id="letter-section" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">✦ Secret Envelope ✦</span>
+        <h2 class="section-title">Love Letter 💌</h2>
+      </div>
+      <div class="glass-panel">
+        <div class="letter-stage">
+          <div class="envelope-wrapper" id="envelope" role="button" tabindex="0" aria-label="เปิดซองจดหมาย">
+            <div class="envelope-body">
+              <div class="envelope-flap"></div>
+              <div class="wax-seal">💗</div>
+              <div class="envelope-pocket"></div>
+            </div>
+          </div>
+          <button type="button" class="btn-chip" id="toggle-letter-btn">✉️ กดที่ซองจดหมายหรือปุ่มนี้เพื่อเปิดอ่าน</button>
+          <div class="letter-paper" id="letter-paper">
+            <div class="letter-text" id="letter-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL WISHES -->
+    <section id="wishes-section" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">✦ From My Heart To You ✦</span>
+        <h2 class="section-title">Special Wishes 🌸</h2>
+      </div>
+      <div class="wishes-grid" id="wishes-grid"></div>
+    </section>
+
+    <!-- INTERACTIVE -->
+    <section id="interactive-section" class="reveal">
+      <div class="section-header">
+        <span class="section-tag">✦ Play &amp; Feel The Love ✦</span>
+        <h2 class="section-title">Interactive Love Features ✨</h2>
+      </div>
+      <div class="glass-panel">
+        <div class="interactive-controls">
+          <button type="button" class="btn-love-action" id="send-heart-btn">ส่งหัวใจให้เธอ ❤️</button>
+          <button type="button" class="btn-love-action" id="random-quote-btn">สุ่มข้อความบอกรัก 🎲</button>
+          <button type="button" class="btn-love-action" id="hug-me-btn">ขอกอดหน่อย 🫂</button>
+        </div>
+        <div class="love-response-box" id="love-response-box">
+          ลองกดปุ่มด้านบน หรือคลิกที่หน้าจอตรงไหนก็ได้เพื่อปล่อยหัวใจได้เลยนะ 💗
+        </div>
+      </div>
+    </section>
+
+    <!-- FOREVER -->
+    <section id="forever-section" class="reveal">
+      <div class="forever-section">
+        <span class="corner-sparkle tl">✨</span>
+        <span class="corner-sparkle tr">✨</span>
+        <span class="corner-sparkle bl">🌸</span>
+        <span class="corner-sparkle br">🌸</span>
+        <div class="forever-heart" aria-hidden="true">💗</div>
+        <div class="forever-message">Happy Anniversary My Love 💗
+ขอบคุณที่อยู่ด้วยกันมาจนถึงวันนี้
+ไม่ว่าจะผ่านไปกี่วัน กี่เดือน หรือกี่ปี
+เค้าก็ยังอยากมีเธออยู่ข้าง ๆ แบบนี้เสมอ
+ขอให้เรื่องราวของเรายาวนานไปเรื่อย ๆ
+และขอให้เราเป็นความสุขของกันและกันตลอดไป</div>
+        <div class="forever-signoff">I LOVE YOU FOREVER ♡</div>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" id="scroll-top-btn" aria-label="กลับขึ้นด้านบน" title="กลับขึ้นด้านบน">💗</button>
+
+  <!-- LIGHTBOX -->
+  <div class="modal-backdrop" id="lightbox-modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="close-lightbox" aria-label="ปิด">✕</button>
+      <img src="" alt="" class="lightbox-img" id="lightbox-img" />
+      <p class="polaroid-caption" id="lightbox-caption" style="font-size: 1.06rem;"></p>
+      <p class="polaroid-date" id="lightbox-date"></p>
+    </div>
+  </div>
+
+  <!-- SETTINGS (ย้ายปุ่มจัดการรูปทั้งหมดมาไว้ที่นี่) -->
+  <div class="modal-backdrop" id="settings-modal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="close-settings" aria-label="ปิด">✕</button>
+      <h3 style="font-family: var(--font-display); color: var(--accent-deep); margin-bottom: 14px;">
+        ✏️ ตั้งค่าข้อมูลความรักของเรา
+      </h3>
+      <div class="form-group"><label for="input-my-name">ชื่อของเค้า (ผู้ส่ง)</label><input type="text" id="input-my-name" /></div>
+      <div class="form-group"><label for="input-partner-name">ชื่อคนรัก (ผู้รับ)</label><input type="text" id="input-partner-name" /></div>
+      <div class="form-group"><label for="input-start-date">วันและเวลาที่เริ่มคบกัน (ใช้เป็นรหัสผ่านด้วย)</label><input type="datetime-local" id="input-start-date" /></div>
+      <div class="form-group"><label for="input-letter">ข้อความใน Love Letter</label><textarea id="input-letter"></textarea></div>
+      <div class="form-group"><label for="input-audio-url">ลิงก์ไฟล์เพลง MP3</label><input type="url" id="input-audio-url" placeholder="https://example.com/love-song.mp3" /></div>
+
+      <!-- ส่วนจัดการรูปภาพในหน้าตั้งค่า -->
+      <div class="settings-photo-box">
+        <h4>📸 จัดการรูปภาพใน Our Memories</h4>
+        <div class="settings-photo-actions">
+          <button type="button" class="btn-love-action" id="add-photo-btn">➕ เพิ่มรูปจากเครื่อง</button>
+          <button type="button" class="btn-love-action" id="add-url-photo-btn">🔗 เพิ่มรูปจากลิงก์</button>
+          <button type="button" class="btn-love-action btn-export-highlight" id="download-embedded-btn">💾 ดาวน์โหลดเว็บพร้อมรูปถาวร</button>
+          <input type="file" id="photo-file-input" accept="image/*" multiple hidden />
+        </div>
+        <p class="settings-photo-note">
+          💡 เพิ่มรูปเสร็จแล้วกดปุ่ม <b>"💾 ดาวน์โหลดเว็บพร้อมรูปถาวร"</b> เพื่อรับไฟล์ <code>index.html</code> ตัวใหม่ที่ฝังรูปไว้ในเว็บ เปิดเครื่องไหนรูปก็อยู่ครบแน่นอนครับ
+        </p>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-chip" id="reset-defaults-btn">รีเซ็ตค่าเริ่มต้น</button>
+        <button type="button" class="btn-primary-love" id="save-settings-btn" style="padding: 10px 24px; font-size: 0.98rem;">บันทึกข้อมูล 💾</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bg-audio" loop preload="none"></audio>
+
+  <!-- ข้อมูลเริ่มต้นที่ฝังอยู่ในไฟล์ HTML -->
+  <script id="embedded-config-data" type="application/json">null</script>
+
+  <script>
+    const STORAGE_KEY = "love_countdown_anniversary_v6";
+    const IDB_NAME = "LoveMemoriesDB_v6";
+    const IDB_STORE = "appState";
+
+    function createSvgPhoto(title, subtitle, bg1, accent) {
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="480" viewBox="0 0 600 480">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${bg1}"/><stop offset="100%" stop-color="#fff9fb"/></linearGradient></defs>
+        <rect width="600" height="480" fill="url(#g)"/>
+        <circle cx="300" cy="205" r="88" fill="#ffffff" opacity="0.9"/>
+        <text x="300" y="226" font-size="68" text-anchor="middle">💗</text>
+        <text x="300" y="330" font-family="sans-serif" font-size="28" font-weight="bold" fill="${accent}" text-anchor="middle">${title}</text>
+        <text x="300" y="368" font-family="sans-serif" font-size="18" fill="#6b4856" text-anchor="middle">${subtitle}</text>
+      </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    const DEFAULT_CONFIG = {
+      myName: "เค้า",
+      partnerName: "เธอ",
+      startDate: "2021-12-19T00:00",
+      audioUrl: "",
+      letterText: `ถึงคนพิเศษของเค้า ❤️
+ขอบคุณที่เข้ามาเป็นส่วนหนึ่งในชีวิต ขอบคุณทุกเสียงหัวเราะ ทุกความสุข และทุกช่วงเวลาที่เราได้ใช้ร่วมกัน
+ถึงบางครั้งเราอาจจะงอแงหรือไม่เข้าใจกันบ้าง แต่เค้าอยากให้รู้ว่าเธอเป็นคนสำคัญมาก ๆ และเค้ายังอยากจับมือเธอเดินไปด้วยกันแบบนี้ในทุก ๆ วัน
+ขอให้เราเป็นรอยยิ้มให้กัน เป็นกำลังใจให้กัน และอยู่ด้วยกันไปนาน ๆ เลยนะ
+รักเธอที่สุดเลย 💗`,
+      memories: [
+        { id: "mem-1", caption: "เดทแรกของเรา ใจเต้นแรงมากเลย 🥺💗", date: "First Date", sticker: "🎀", src: createSvgPhoto("First Date 💗", "รอยยิ้มวันแรกที่เจอกัน", "#ffd6e5", "#d6336c") },
+        { id: "mem-2", caption: "กินของอร่อยด้วยกัน อิ่มใจที่สุด ✨", date: "Sweet Meal", sticker: "🍰", src: createSvgPhoto("Sweet Moments 🌸", "ของหวานว่าหวานแล้ว ยังแพ้เธอ", "#ffe8d6", "#e07b55") },
+        { id: "mem-3", caption: "เดินเล่นด้วยกันยามเย็น ลมเย็นสบายมาก", date: "Sunset Walk", sticker: "🌷", src: createSvgPhoto("Together Always 🌷", "เดินข้างกันไปเรื่อย ๆ นะ", "#f3e5ff", "#a268cc") },
+        { id: "mem-4", caption: "ภาพถ่ายคู่สุดน่ารักที่ชอบที่สุดเลย", date: "Favorite Photo", sticker: "⭐", src: createSvgPhoto("My Favorite 💕", "อยู่ด้วยกันแบบนี้ไปนาน ๆ นะ", "#e3f6ff", "#52a2d8") }
+      ]
+    };
+
+    function getEmbeddedConfig() {
+      try {
+        const el = document.getElementById("embedded-config-data");
+        if (!el) return null;
+        const parsed = JSON.parse(el.textContent.trim());
+        if (parsed && typeof parsed === "object") return parsed;
+      } catch (e) {}
+      return null;
+    }
+
+    const SPECIAL_WISHES = [
+      { icon: "😊", text: "ขอให้เธอยิ้มเยอะ ๆ ในทุกวัน" },
+      { icon: "🌈", text: "ขอให้ทุกวันของเธอเต็มไปด้วยความสุข" },
+      { icon: "🌟", text: "ขอให้ความฝันของเธอเป็นจริง" },
+      { icon: "💞", text: "ขอให้เรารักและเข้าใจกันมากขึ้น" },
+      { icon: "🥂", text: "ขอให้มีวันครบรอบแบบนี้ไปด้วยกันอีกหลาย ๆ ปี" }
+    ];
+
+    const LOVE_QUOTES = [
+      "ไม่ว่าวันนี้จะเหนื่อยแค่ไหน แค่ได้เห็นหน้าเธอหรือคุยกับเธอ เค้าก็หายเหนื่อยแล้ว 💗",
+      "ขอบคุณนะที่คอยอยู่ข้าง ๆ กันเสมอมา รักเธอมากกว่าเมื่อวาน และจะรักมากขึ้นอีกในวันพรุ่งนี้ ✨",
+      "ถ้าความสุขมีหน้าตา สำหรับเค้ามันคือรอยยิ้มของเธอเลยนะ 😊💕",
+      "จับมือกันไว้นะ ไม่ว่าจะอีกกี่ปีข้างหน้า เค้าก็ยังเลือกเธอเหมือนเดิมเสมอ 🌸",
+      "เธอคือของขวัญที่ดีที่สุดที่โชคชะตามอบให้เค้าเลยนะ 🎁💗"
+    ];
+
+    function openDB() {
+      return new Promise((resolve, reject) => {
+        const req = indexedDB.open(IDB_NAME, 1);
+        req.onupgradeneeded = () => {
+          const db = req.result;
+          if (!db.objectStoreNames.contains(IDB_STORE)) db.createObjectStore(IDB_STORE);
+        };
+        req.onsuccess = () => resolve(req.result);
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    async function loadInitialState() {
+      const embedded = getEmbeddedConfig();
+      const base = embedded ? { ...structuredClone(DEFAULT_CONFIG), ...embedded } : structuredClone(DEFAULT_CONFIG);
+
+      try {
+        const db = await openDB();
+        const saved = await new Promise((resolve, reject) => {
+          const tx = db.transaction(IDB_STORE, "readonly");
+          const getReq = tx.objectStore(IDB_STORE).get(STORAGE_KEY);
+          getReq.onsuccess = () => resolve(getReq.result);
+          getReq.onerror = () => reject(getReq.error);
+        });
+        if (saved && saved.memories && saved.memories.length) {
+          if (embedded && (!saved._embeddedVersion || embedded._embeddedVersion > saved._embeddedVersion)) {
+            return base;
+          }
+          return { ...base, ...saved };
+        }
+      } catch (e) {}
+      return base;
+    }
+
+    async function saveState() {
+      try {
+        const db = await openDB();
+        await new Promise((resolve, reject) => {
+          const tx = db.transaction(IDB_STORE, "readwrite");
+          tx.objectStore(IDB_STORE).put(state, STORAGE_KEY);
+          tx.oncomplete = () => resolve();
+          tx.onerror = () => reject(tx.error);
+        });
+      } catch (e) {}
+    }
+
+    function compressImageToDataUrl(file, maxWidth = 800, quality = 0.78) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            const ratio = img.width > maxWidth ? maxWidth / img.width : 1;
+            const canvas = document.createElement("canvas");
+            canvas.width = Math.round(img.width * ratio);
+            canvas.height = Math.round(img.height * ratio);
+            canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+            resolve(canvas.toDataURL("image/jpeg", quality));
+          };
+          img.onerror = () => resolve(ev.target.result);
+          img.src = ev.target.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function downloadEmbeddedHTML() {
+      state._embeddedVersion = Date.now();
+      const docClone = document.documentElement.cloneNode(true);
+
+      const welcome = docClone.querySelector("#welcome-screen");
+      if (welcome) welcome.classList.remove("hidden-screen");
+      const mainApp = docClone.querySelector("#main-app");
+      if (mainApp) mainApp.classList.remove("visible");
+
+      const ambient = docClone.querySelector("#ambient-layer");
+      if (ambient) ambient.innerHTML = "";
+      const grid = docClone.querySelector("#polaroid-grid");
+      if (grid) grid.innerHTML = "";
+
+      const dataScript = docClone.querySelector("#embedded-config-data");
+      if (dataScript) {
+        dataScript.textContent = JSON.stringify(state).replace(/</g, "\\u003c");
+      }
+
+      const htmlContent = "<!DOCTYPE html>\n" + docClone.outerHTML;
+      const blob = new Blob([htmlContent], { type: "text/html;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => {
+        URL.revokeObjectURL(a.href);
+        a.remove();
+      }, 500);
+
+      alert("ดาวน์โหลดไฟล์ index.html เรียบร้อยแล้ว! 💗\nรูปภาพทั้งหมดถูกฝังไว้ในไฟล์นี้แล้ว นำไฟล์นี้ไปอัปโหลดขึ้นเว็บ (หรือส่งให้แฟน) เปิดในเครื่องไหนรูปก็อยู่ครบแน่นอนครับ!");
+    }
+
+    let state = structuredClone(DEFAULT_CONFIG);
+
+    const progressBar = document.getElementById("scroll-progress");
+    const scrollTopBtn = document.getElementById("scroll-top-btn");
+    let scrollTicking = false;
+    window.addEventListener("scroll", () => {
+      if (!scrollTicking) {
+        requestAnimationFrame(() => {
+          const scrollTop = window.scrollY;
+          const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+          progressBar.style.width = `${docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0}%`;
+          scrollTopBtn.classList.toggle("show", scrollTop > 420);
+          scrollTicking = false;
+        });
+        scrollTicking = true;
+      }
+    }, { passive: true });
+    scrollTopBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    function initAmbientEffects() {
+      const layer = document.getElementById("ambient-layer");
+      layer.innerHTML = "";
+      const symbols = ["💗", "🩷", "🌸", "✨", "🌷"];
+      const count = window.innerWidth < 600 ? 10 : 16;
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement("div");
+        el.className = "floating-item";
+        el.textContent = symbols[i % symbols.length];
+        el.style.left = `${Math.random() * 100}%`;
+        el.style.fontSize = `${0.95 + Math.random() * 0.8}rem`;
+        const duration = 12 + Math.random() * 10;
+        el.style.animationDuration = `${duration}s`;
+        el.style.animationDelay = `${-Math.random() * duration}s`;
+        el.style.setProperty("--sway", `${(Math.random() > 0.5 ? 1 : -1) * 18}px`);
+        layer.appendChild(el);
+      }
+      const starCount = window.innerWidth < 600 ? 10 : 18;
+      for (let s = 0; s < starCount; s++) {
+        const star = document.createElement("div");
+        star.className = "twinkle-star";
+        star.style.left = `${Math.random() * 100}%`;
+        star.style.top = `${Math.random() * 100}%`;
+        star.style.setProperty("--dur", `${2.5 + Math.random() * 3}s`);
+        star.style.animationDelay = `${Math.random() * 3}s`;
+        layer.appendChild(star);
+      }
+    }
+
+    function rainPetals(count = 48) {
+      const icons = ["🌸", "💗", "💖", "💕", "✨", "❤️", "🩷"];
+      for (let i = 0; i < count; i++) {
+        const p = document.createElement("div");
+        p.className = "rain-petal";
+        p.textContent = icons[i % icons.length];
+        p.style.left = `${Math.random() * 100}vw`;
+        p.style.setProperty("--sz", `${1.25 + Math.random() * 1.1}rem`);
+        p.style.animationDuration = `${2.2 + Math.random() * 2.2}s`;
+        p.style.animationDelay = `${Math.random() * 0.8}s`;
+        p.style.setProperty("--drift", `${(Math.random() - 0.5) * 160}px`);
+        document.body.appendChild(p);
+        setTimeout(() => p.remove(), 5500);
+      }
+    }
+
+    function spawnHeartBurst(originX, originY, amount = 32, maxDist = 260) {
+      const emojis = ["💗", "💖", "💕", "🌸", "✨", "❤️", "🩷"];
+      for (let i = 0; i < amount; i++) {
+        const h = document.createElement("div");
+        h.className = "mega-burst-heart";
+        h.textContent = emojis[i % emojis.length];
+        h.style.setProperty("--ox", `${originX}px`);
+        h.style.setProperty("--oy", `${originY}px`);
+        h.style.setProperty("--sz", `${1.4 + Math.random() * 1.25}rem`);
+        h.style.setProperty("--sc", `${1.1 + Math.random() * 0.75}`);
+        h.style.setProperty("--dur", `${1.05 + Math.random() * 0.6}s`);
+        const angle = (Math.PI * 2 * i) / amount + (Math.random() - 0.5) * 0.35;
+        const dist = 80 + Math.random() * maxDist;
+        h.style.setProperty("--tx", `${Math.cos(angle) * dist}px`);
+        h.style.setProperty("--ty", `${Math.sin(angle) * dist - 20}px`);
+        h.style.setProperty("--rot", `${(Math.random() - 0.5) * 110}deg`);
+        document.body.appendChild(h);
+        setTimeout(() => h.remove(), 1750);
+      }
+    }
+
+    // เอฟเฟกต์หัวใจแตกกระจายแบบจัดเต็ม 3 ระลอก!
+    function triggerHeartCelebration() {
+      const flash = document.getElementById("unlock-flash");
+      flash.classList.remove("flash"); void flash.offsetWidth; flash.classList.add("flash");
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      const maxR = Math.max(w, h) * 0.62;
+
+      // ระลอกที่ 1: กลางจอระเบิดใหญ่ + ฝนหัวใจ
+      spawnHeartBurst(w * 0.5, h * 0.5, 48, maxR);
+      rainPetals(52);
+
+      // ระลอกที่ 2: ซ้าย - ขวา
+      setTimeout(() => {
+        spawnHeartBurst(w * 0.22, h * 0.38, 28, maxR * 0.55);
+        spawnHeartBurst(w * 0.78, h * 0.38, 28, maxR * 0.55);
+      }, 220);
+
+      // ระลอกที่ 3: ล่างซ้าย - ล่างขวา - บนกลาง
+      setTimeout(() => {
+        spawnHeartBurst(w * 0.3, h * 0.72, 24, maxR * 0.5);
+        spawnHeartBurst(w * 0.7, h * 0.72, 24, maxR * 0.5);
+        spawnHeartBurst(w * 0.5, h * 0.22, 24, maxR * 0.45);
+      }, 480);
+    }
+
+    const passcodeModal = document.getElementById("passcode-modal");
+    const passcodeBox = document.getElementById("passcode-box");
+    const passcodeInput = document.getElementById("passcode-date-input");
+    const passcodeError = document.getElementById("passcode-error");
+
+    function openPasscodePrompt() {
+      passcodeError.textContent = ""; passcodeInput.value = "";
+      passcodeModal.classList.add("open");
+    }
+
+    function verifyAnniversaryDate() {
+      const expectedDate = (state.startDate || "").slice(0, 10);
+      const typedDate = passcodeInput.value;
+      if (!typedDate) {
+        passcodeError.textContent = "เลือกวันที่ก่อนน้า 🥺";
+        passcodeBox.classList.remove("shake"); void passcodeBox.offsetWidth; passcodeBox.classList.add("shake");
+        return;
+      }
+      if (typedDate === expectedDate) {
+        passcodeModal.classList.remove("open");
+        triggerHeartCelebration();
+        document.getElementById("welcome-screen").classList.add("hidden-screen");
+        document.getElementById("main-app").classList.add("visible");
+        observeReveals();
+      } else {
+        passcodeError.textContent = "ยังไม่ใช่วันนี้น้าา ลองนึกดูใหม่สิ 😝💗";
+        passcodeBox.classList.remove("shake"); void passcodeBox.offsetWidth; passcodeBox.classList.add("shake");
+      }
+    }
+
+    document.getElementById("open-heart-btn").addEventListener("click", openPasscodePrompt);
+    document.getElementById("welcome-heart").addEventListener("click", openPasscodePrompt);
+    document.getElementById("close-passcode").addEventListener("click", () => passcodeModal.classList.remove("open"));
+    document.getElementById("verify-passcode-btn").addEventListener("click", verifyAnniversaryDate);
+    passcodeInput.addEventListener("keydown", (e) => { if (e.key === "Enter") verifyAnniversaryDate(); });
+
+    function observeReveals() {
+      const observer = new IntersectionObserver(
+        (entries) => entries.forEach((e) => e.isIntersecting && e.target.classList.add("in-view")),
+        { threshold: 0.08 }
+      );
+      document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+    }
+
+    function pad2(n) { return String(n).padStart(2, "0"); }
+    function setText(id, val) {
+      const el = document.getElementById(id);
+      if (el && el.textContent !== val) el.textContent = val;
+    }
+
+    function updateCountdown() {
+      const start = new Date(state.startDate);
+      const now = new Date();
+      if (Number.isNaN(start.getTime())) return;
+
+      if (now < start) {
+        const totalSec = Math.floor(Math.max(0, start - now) / 1000);
+        setText("cd-years", "0"); setText("cd-months", "0");
+        setText("cd-days", String(Math.floor(totalSec / 86400)));
+        setText("cd-hours", pad2(Math.floor((totalSec % 86400) / 3600)));
+        setText("cd-minutes", pad2(Math.floor((totalSec % 3600) / 60)));
+        setText("cd-seconds", pad2(totalSec % 60));
+        return;
+      }
+
+      let years = now.getFullYear() - start.getFullYear();
+      let months = now.getMonth() - start.getMonth();
+      let days = now.getDate() - start.getDate();
+      let hours = now.getHours() - start.getHours();
+      let minutes = now.getMinutes() - start.getMinutes();
+      let seconds = now.getSeconds() - start.getSeconds();
+
+      if (seconds < 0) { seconds += 60; minutes -= 1; }
+      if (minutes < 0) { minutes += 60; hours -= 1; }
+      if (hours < 0) { hours += 24; days -= 1; }
+      if (days < 0) { days += new Date(now.getFullYear(), now.getMonth(), 0).getDate(); months -= 1; }
+      if (months < 0) { months += 12; years -= 1; }
+
+      setText("cd-years", String(Math.max(0, years)));
+      setText("cd-months", String(Math.max(0, months)));
+      setText("cd-days", String(Math.max(0, days)));
+      setText("cd-hours", pad2(Math.max(0, hours)));
+      setText("cd-minutes", pad2(Math.max(0, minutes)));
+      setText("cd-seconds", pad2(Math.max(0, seconds)));
+
+      const lastAnniv = new Date(start);
+      lastAnniv.setFullYear(now.getFullYear());
+      if (lastAnniv > now) lastAnniv.setFullYear(now.getFullYear() - 1);
+      const nextAnniv = new Date(lastAnniv);
+      nextAnniv.setFullYear(lastAnniv.getFullYear() + 1);
+      const progress = Math.min(100, Math.max(0, ((now - lastAnniv) / (nextAnniv - lastAnniv)) * 100));
+      const daysLeft = Math.ceil((nextAnniv - now) / 86400000);
+      const nextYearCount = nextAnniv.getFullYear() - start.getFullYear();
+
+      setText("milestone-title", `🎀 อีก ${daysLeft} วัน จะครบรอบ ${nextYearCount} ปีของเรา`);
+      setText("milestone-percent", `${progress.toFixed(1)}%`);
+      document.getElementById("milestone-fill").style.width = `${progress}%`;
+    }
+
+    function renderProfileTexts() {
+      setText("display-couple-names", `${state.myName} 💗 ${state.partnerName}`);
+      setText("nav-couple-title", `${state.myName} & ${state.partnerName}`);
+      const dt = new Date(state.startDate);
+      if (!Number.isNaN(dt.getTime())) {
+        const formatted = dt.toLocaleDateString("th-TH", { year: "numeric", month: "long", day: "numeric", hour: "2-digit", minute: "2-digit" });
+        setText("display-start-date", `เริ่มต้นรักกันตั้งแต่วันที่ ${formatted} น.`);
+      }
+      setText("letter-content", state.letterText);
+    }
+
+    function escapeHtml(str) {
+      return String(str).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
+    }
+
+    function renderMemories() {
+      const grid = document.getElementById("polaroid-grid");
+      grid.innerHTML = "";
+      state.memories.forEach((item, idx) => {
+        const card = document.createElement("article");
+        card.className = "polaroid-card";
+        card.innerHTML = `
+          <button type="button" class="delete-photo-btn" title="ลบรูปนี้">✕</button>
+          <div class="polaroid-frame">
+            <img src="${item.src}" alt="${escapeHtml(item.caption)}" loading="lazy" decoding="async" />
+            <span class="sticker-corner">${item.sticker || "💗"}</span>
+            <span class="heart-badge-corner">💞</span>
+          </div>
+          <p class="polaroid-caption">${escapeHtml(item.caption)}</p>
+          <p class="polaroid-date">${escapeHtml(item.date || "")}</p>
+        `;
+        card.addEventListener("click", () => {
+          document.getElementById("lightbox-img").src = item.src;
+          document.getElementById("lightbox-caption").textContent = item.caption;
+          document.getElementById("lightbox-date").textContent = item.date || "";
+          document.getElementById("lightbox-modal").classList.add("open");
+        });
+        card.querySelector(".delete-photo-btn").addEventListener("click", async (e) => {
+          e.stopPropagation();
+          state.memories.splice(idx, 1);
+          await saveState();
+          renderMemories();
+        });
+        grid.appendChild(card);
+      });
+    }
+
+    document.getElementById("close-lightbox").addEventListener("click", () => document.getElementById("lightbox-modal").classList.remove("open"));
+    document.getElementById("lightbox-modal").addEventListener("click", (e) => { if (e.target.id === "lightbox-modal") e.currentTarget.classList.remove("open"); });
+
+    const fileInput = document.getElementById("photo-file-input");
+    document.getElementById("add-photo-btn").addEventListener("click", () => fileInput.click());
+    fileInput.addEventListener("change", async (e) => {
+      const files = Array.from(e.target.files || []);
+      const stickers = ["🎀", "🌸", "✨", "🍓", "🧸", "💫"];
+      const todayStr = new Date().toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "numeric" });
+      for (let i = 0; i < files.length; i++) {
+        const file = files[i];
+        const compressedSrc = await compressImageToDataUrl(file);
+        const cap = prompt(`พิมพ์ข้อความใต้ภาพ "${file.name}"`, "ความทรงจำดี ๆ ของเรา 💗") ?? "ความทรงจำดี ๆ ของเรา 💗";
+        state.memories.unshift({
+          id: `mem-${Date.now()}-${i}`,
+          src: compressedSrc,
+          caption: cap.trim() || "ความทรงจำดี ๆ ของเรา 💗",
+          date: todayStr,
+          sticker: stickers[(state.memories.length + i) % stickers.length]
+        });
+      }
+      await saveState();
+      renderMemories();
+      fileInput.value = "";
+    });
+
+    document.getElementById("add-url-photo-btn").addEventListener("click", async () => {
+      const url = prompt("วางลิงก์รูปภาพ (เช่น https://...jpg)");
+      if (!url || !url.trim()) return;
+      const cap = prompt("พิมพ์ข้อความใต้ภาพ", "ความทรงจำดี ๆ ของเรา 💗") ?? "ความทรงจำดี ๆ ของเรา 💗";
+      const date = new Date().toLocaleDateString("th-TH", { day: "numeric", month: "short", year: "numeric" });
+      state.memories.unshift({ id: `mem-${Date.now()}`, src: url.trim(), caption: cap.trim() || "ความทรงจำดี ๆ ของเรา 💗", date, sticker: "💗" });
+      await saveState();
+      renderMemories();
+    });
+
+    document.getElementById("download-embedded-btn").addEventListener("click", downloadEmbeddedHTML);
+
+    function toggleLetter() {
+      const env = document.getElementById("envelope");
+      const paper = document.getElementById("letter-paper");
+      const isOpen = env.classList.toggle("open");
+      paper.classList.toggle("revealed", isOpen);
+      if (isOpen) {
+        const r = env.getBoundingClientRect();
+        spawnHeartBurst(r.left + r.width / 2, r.top + r.height / 2, 22, 200);
+      }
+    }
+    document.getElementById("envelope").addEventListener("click", toggleLetter);
+    document.getElementById("toggle-letter-btn").addEventListener("click", toggleLetter);
+
+    function renderWishes() {
+      document.getElementById("wishes-grid").innerHTML = SPECIAL_WISHES.map(
+        (w) => `<div class="wish-card"><span class="wish-icon">${w.icon}</span><p class="wish-text">${w.text}</p></div>`
+      ).join("");
+    }
+
+    const responseBox = document.getElementById("love-response-box");
+    document.getElementById("send-heart-btn").addEventListener("click", () => {
+      triggerHeartCelebration();
+      responseBox.innerHTML = `ส่งหัวใจดวงโต ๆ ไปให้ <strong>${escapeHtml(state.partnerName)}</strong> เต็มจอเลยนะ ❤️💗💖`;
+    });
+    document.getElementById("random-quote-btn").addEventListener("click", () => {
+      responseBox.textContent = LOVE_QUOTES[Math.floor(Math.random() * LOVE_QUOTES.length)];
+    });
+    document.getElementById("hug-me-btn").addEventListener("click", () => {
+      responseBox.innerHTML = `🫂💗🫂&nbsp; กอดแน่น ๆ เลยนะคนเก่งของ${escapeHtml(state.myName)} อบอุ่นที่สุดเลย!`;
+    });
+
+    document.addEventListener("click", (e) => {
+      if (e.target.closest("button, a, input, textarea, .modal-box, .envelope-wrapper")) return;
+      const heart = document.createElement("div");
+      heart.className = "click-heart";
+      heart.textContent = ["💗", "💖", "💕", "✨"][Math.floor(Math.random() * 4)];
+      heart.style.left = `${e.clientX}px`; heart.style.top = `${e.clientY}px`;
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 880);
+    });
+
+    let isPlayingMusic = false, audioCtx = null, melodyTimer = null, noteIndex = 0;
+    const bgAudio = document.getElementById("bg-audio");
+    const musicBtn = document.getElementById("music-toggle-btn");
+    const musicLabel = document.getElementById("music-label");
+    const gentleNotes = [261.63, 329.63, 392.00, 493.88, 523.25, 392.00, 329.63, 293.66];
+
+    function playSoftChime(freq) {
+      if (!audioCtx) {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        audioCtx = new AC();
+      }
+      if (audioCtx.state === "suspended") audioCtx.resume();
+      const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
+      osc.type = "sine"; osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+      gain.gain.setValueAtTime(0.0001, audioCtx.currentTime);
+      gain.gain.exponentialRampToValueAtTime(0.035, audioCtx.currentTime + 0.08);
+      gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + 1.35);
+      osc.connect(gain); gain.connect(audioCtx.destination);
+      osc.start(); osc.stop(audioCtx.currentTime + 1.4);
+    }
+
+    function startMusic() {
+      isPlayingMusic = true; musicBtn.classList.add("active"); musicLabel.textContent = "กำลังเล่นเพลงรัก";
+      if (state.audioUrl) { bgAudio.src = state.audioUrl; bgAudio.play().catch(() => {}); }
+      else {
+        playSoftChime(gentleNotes[noteIndex++ % gentleNotes.length]);
+        melodyTimer = setInterval(() => playSoftChime(gentleNotes[noteIndex++ % gentleNotes.length]), 900);
+      }
+    }
+    function stopMusic() {
+      isPlayingMusic = false; musicBtn.classList.remove("active"); musicLabel.textContent = "เปิดเพลงรัก";
+      bgAudio.pause();
+      if (melodyTimer) { clearInterval(melodyTimer); melodyTimer = null; }
+    }
+    musicBtn.addEventListener("click", () => (isPlayingMusic ? stopMusic() : startMusic()));
+
+    const settingsModal = document.getElementById("settings-modal");
+    document.getElementById("open-settings-btn").addEventListener("click", () => {
+      document.getElementById("input-my-name").value = state.myName;
+      document.getElementById("input-partner-name").value = state.partnerName;
+      document.getElementById("input-start-date").value = state.startDate;
+      document.getElementById("input-letter").value = state.letterText;
+      document.getElementById("input-audio-url").value = state.audioUrl || "";
+      settingsModal.classList.add("open");
+    });
+    document.getElementById("close-settings").addEventListener("click", () => settingsModal.classList.remove("open"));
+    settingsModal.addEventListener("click", (e) => { if (e.target.id === "settings-modal") e.currentTarget.classList.remove("open"); });
+
+    document.getElementById("save-settings-btn").addEventListener("click", async () => {
+      state.myName = document.getElementById("input-my-name").value.trim() || "เค้า";
+      state.partnerName = document.getElementById("input-partner-name").value.trim() || "เธอ";
+      state.startDate = document.getElementById("input-start-date").value || DEFAULT_CONFIG.startDate;
+      state.letterText = document.getElementById("input-letter").value || DEFAULT_CONFIG.letterText;
+      state.audioUrl = document.getElementById("input-audio-url").value.trim();
+      await saveState();
+      renderProfileTexts(); updateCountdown();
+      if (isPlayingMusic) { stopMusic(); startMusic(); }
+      settingsModal.classList.remove("open");
+    });
+
+    document.getElementById("reset-defaults-btn").addEventListener("click", async () => {
+      if (!confirm("ต้องการคืนค่าข้อมูลเริ่มต้นทั้งหมดใช่ไหม?")) return;
+      state = structuredClone(DEFAULT_CONFIG);
+      await saveState();
+      renderProfileTexts(); renderMemories(); updateCountdown();
+      settingsModal.classList.remove("open");
+    });
+
+    (async () => {
+      state = await loadInitialState();
+      initAmbientEffects();
+      renderProfileTexts();
+      renderWishes();
+      renderMemories();
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+    })();
+  </script>
+</body>
+</html>
